@@ -2,6 +2,8 @@ import logging
 import uvicorn
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 load_dotenv()
 logging.basicConfig(level=logging.INFO)
 
